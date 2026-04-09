@@ -1,4 +1,4 @@
-marca;producto;year;week;sellout_sales;sellout_units;cogs;views;sellin_sales;sellin_units;sellout_pvp;sellable;sellable90d;unsellable;stockout;accepted;pending;returned_units
+brand;product;year;week;sellout_sales;sellout_units;cogs;views;sellin_sales;sellin_units;sellout_pvp;sellable;sellable90d;unsellable;stockout;accepted;pending;returned_units
 1;1;2024;1;32.12;14.0;24.5;8.0;0.0;0.0;22.942;61.0;19.0;0.0;0.0;0.0;0.0;0.0
 1;1;2024;2;21.88;10.0;17.5;11.0;21.0;12.0;2.188;76.0;18.0;0.0;0.0;0.0;0.0;0.0
 1;1;2024;3;9.04;4.0;7.0;11.0;0.0;0.0;2.26;67.0;13.0;0.0;0.0;0.0;0.0;0.0
